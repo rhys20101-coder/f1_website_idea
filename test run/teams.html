@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>F1 Teams 2026</title>
+    <meta name="description" content="Browse all Formula 1 teams for the 2026 season." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">F1</span>
+            <span class="brand-copy">Teams</span>
+          </div>
+          <div class="nav-links">
+            <div class="site-nav">
+              <a class="nav-item" href="index.html">Home</a>
+              <a class="nav-item is-current" href="teams.html">Teams</a>
+              <a class="nav-item" href="drivers.html">Drivers</a>
+              <a class="nav-item" href="standings.html">Standings</a>
+              <a class="nav-item" href="calendar.html">Calendar</a>
+            </div>
+          </div>
+        </nav>
+        <div class="page-header">
+          <div class="hero-content">
+            <p class="eyebrow">2026 Formula 1 teams</p>
+            <h1>Browse the full team lineup.</h1>
+            <p class="hero-text">Open any team page to read its snapshot, history, legacy, and current driver pairing.</p>
+          </div>
+          <div class="page-visual">
+            <img
+              src="https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_3392/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Bahrain/2210077113.webp"
+              alt="Mercedes Formula 1 car during testing"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="grid-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">All teams</p>
+            <h2>2026 constructors</h2>
+          </div>
+        </div>
+        <div id="teams-grid" class="team-grid"></div>
+      </main>
+    </div>
+    <script src="data.js"></script>
+    <script src="teams.js"></script>
+  </body>
+</html>

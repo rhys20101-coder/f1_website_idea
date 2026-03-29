@@ -1,0 +1,22 @@
+<svg width="900" height="600" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="600" rx="36" fill="#081122"/>
+  <rect x="36" y="36" width="828" height="528" rx="28" fill="#101935"/>
+  <rect x="104" y="122" width="198" height="280" rx="28" fill="url(#p1)"/>
+  <rect x="350" y="176" width="198" height="226" rx="28" fill="url(#p2)"/>
+  <rect x="596" y="232" width="198" height="170" rx="28" fill="url(#p3)"/>
+  <rect x="104" y="430" width="690" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.12"/>
+  <defs>
+    <linearGradient id="p1" x1="104" y1="122" x2="302" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FF2D55"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="350" y1="176" x2="548" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C0C6D9"/>
+      <stop offset="1" stop-color="#4DE2FF"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="596" y1="232" x2="794" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8000"/>
+      <stop offset="1" stop-color="#FFB86B"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,7 @@
+<svg width="320" height="180" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="180" rx="26" fill="#11151D"/>
+  <path d="M42 54H62V82H88V54H108V126H88V98H62V126H42V54Z" fill="#F5F7FF"/>
+  <path d="M124 126L151 54H174L201 126H180L175 111H149L144 126H124ZM154 95H170L162 73L154 95Z" fill="#E10600"/>
+  <text x="214" y="88" fill="#F5F7FF" font-family="Orbitron, Arial, sans-serif" font-size="28" font-weight="700">HAAS</text>
+  <text x="214" y="115" fill="#A9B3D1" font-family="Sora, Arial, sans-serif" font-size="15">F1 TEAM</text>
+</svg>

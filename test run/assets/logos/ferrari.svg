@@ -1,0 +1,7 @@
+<svg width="320" height="180" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="180" rx="26" fill="#1A0D10"/>
+  <rect x="32" y="34" width="70" height="112" rx="16" fill="#FFD84D"/>
+  <path d="M56 112C67 93 70 76 78 58C82 71 84 85 78 98C85 97 90 92 92 86C94 94 90 108 74 120L56 112Z" fill="#171717"/>
+  <text x="124" y="83" fill="#F5F7FF" font-family="Orbitron, Arial, sans-serif" font-size="30" font-weight="700">FERRARI</text>
+  <text x="124" y="112" fill="#FF9D90" font-family="Sora, Arial, sans-serif" font-size="15">SCUDERIA</text>
+</svg>

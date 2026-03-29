@@ -1,0 +1,39 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#081122"/>
+  <rect x="40" y="40" width="1120" height="720" rx="28" fill="url(#bg)"/>
+  <path d="M93 614C238 515 357 470 534 455C690 442 807 392 1092 218" stroke="url(#track)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M148 630C293 531 412 486 589 471C745 458 862 408 1147 234" stroke="#F6F8FF" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 16"/>
+  <circle cx="922" cy="180" r="68" fill="url(#glow)"/>
+  <circle cx="922" cy="180" r="22" fill="#4DE2FF"/>
+  <g filter="url(#shadow)">
+    <path d="M274 496H493L559 455H694L764 496H898L932 534H812L782 575H387L351 534H238L274 496Z" fill="#FF2D55"/>
+    <rect x="473" y="423" width="109" height="34" rx="17" fill="#FFD166"/>
+    <rect x="381" y="575" width="114" height="28" rx="14" fill="#0D1428"/>
+    <rect x="672" y="575" width="114" height="28" rx="14" fill="#0D1428"/>
+    <circle cx="431" cy="592" r="35" fill="#060B17"/>
+    <circle cx="753" cy="592" r="35" fill="#060B17"/>
+    <circle cx="431" cy="592" r="17" fill="#4DE2FF"/>
+    <circle cx="753" cy="592" r="17" fill="#4DE2FF"/>
+  </g>
+  <rect x="104" y="126" width="186" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.12"/>
+  <rect x="104" y="160" width="144" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="104" y="194" width="226" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="1160" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101935"/>
+      <stop offset="0.52" stop-color="#0A1020"/>
+      <stop offset="1" stop-color="#121E3D"/>
+    </linearGradient>
+    <linearGradient id="track" x1="93" y1="614" x2="1092" y2="218" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF2D55"/>
+      <stop offset="1" stop-color="#4DE2FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(922 180) rotate(90) scale(68)">
+      <stop stop-color="#4DE2FF"/>
+      <stop offset="1" stop-color="#4DE2FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="198" y="403" width="774" height="240" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+</svg>

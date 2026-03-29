@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>F1 Standings 2026</title>
+    <meta name="description" content="Current Formula 1 standings for the 2026 season." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">F1</span>
+            <span class="brand-copy">Standings</span>
+          </div>
+          <div class="nav-links">
+            <div class="site-nav">
+              <a class="nav-item" href="index.html">Home</a>
+              <a class="nav-item" href="teams.html">Teams</a>
+              <a class="nav-item" href="drivers.html">Drivers</a>
+              <a class="nav-item is-current" href="standings.html">Standings</a>
+              <a class="nav-item" href="calendar.html">Calendar</a>
+            </div>
+          </div>
+        </nav>
+        <div class="page-header">
+          <div class="hero-content">
+            <p class="eyebrow">Current championship picture</p>
+            <h1>2026 standings.</h1>
+            <p class="hero-text">A quick snapshot of the leading drivers and teams, based on the current official Formula 1 results pages.</p>
+          </div>
+          <div class="page-visual">
+            <img
+              src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250519159.webp"
+              alt="Andrea Kimi Antonelli celebrating after a Formula 1 race"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="calendar-layout">
+        <section class="grid-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Drivers</p>
+              <h2>Drivers' standings</h2>
+            </div>
+            <div>
+              <p class="results-copy">Current official 2026 order, ready for GitHub Actions auto-updates</p>
+              <p id="standings-last-updated" class="results-copy">Last updated: manual snapshot</p>
+            </div>
+          </div>
+          <div id="driver-standings" class="team-grid"></div>
+        </section>
+
+        <section class="grid-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Teams</p>
+              <h2>Constructors' standings</h2>
+            </div>
+            <p class="results-copy">Current official 2026 order, ready for GitHub Actions auto-updates</p>
+          </div>
+          <div id="team-standings" class="team-grid"></div>
+        </section>
+      </main>
+    </div>
+    <script src="standings.js"></script>
+  </body>
+</html>
